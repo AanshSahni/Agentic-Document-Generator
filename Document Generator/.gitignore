@@ -1,0 +1,33 @@
+# VS Code
+.vscode/
+*.code-workspace
+
+# Environment variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Node.js (if applicable for backend/frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac / Windows system files (optional)
+.DS_Store
+Thumbs.db
